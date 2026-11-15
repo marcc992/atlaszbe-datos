@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-11-15",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "11022-zbe-la-linea-de-la-concepcion",
+   "nombre": "ZBE I Centro (La Línea de la Concepción)",
+   "campos": [
+    "estadoSancion"
+   ],
+   "detalle": [
+    "para quien conduce: aviso → sanciona"
+   ]
+  },
+  {
    "fecha": "2026-11-14",
    "ambito": "zona",
    "tipo": "cambio",
