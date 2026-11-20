@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-11-20",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "50297-zbe-casco-historico",
+   "nombre": "ZBE 1 Casco Histórico",
+   "campos": [
+    "editorial.faq"
+   ],
+   "detalle": [
+    "faq: actualizado"
+   ]
+  },
+  {
    "fecha": "2026-11-15",
    "ambito": "zona",
    "tipo": "cambio",
