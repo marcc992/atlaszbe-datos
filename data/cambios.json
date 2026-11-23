@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-11-23",
+   "ambito": "municipio",
+   "tipo": "cambio",
+   "id": "08019",
+   "nombre": "Barcelona",
+   "campos": [
+    "conformeRd953"
+   ],
+   "detalle": [
+    "el MITECO la da por conforme con el RD 953/2026"
+   ]
+  },
+  {
    "fecha": "2026-11-20",
    "ambito": "zona",
    "tipo": "cambio",

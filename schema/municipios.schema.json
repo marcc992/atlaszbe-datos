@@ -44,6 +44,9 @@
               "sin_dato"
             ]
           },
+          "conformeRd953": {
+            "type": "boolean"
+          },
           "zonas": {
             "type": "array",
             "items": {
@@ -69,6 +72,7 @@
           "provincia",
           "ccaa",
           "estadoInventario",
+          "conformeRd953",
           "zonas",
           "inventarioActualizado"
         ]
