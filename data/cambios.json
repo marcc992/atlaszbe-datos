@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-11-26",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "08056-zbe-castelldefels",
+   "nombre": "ZBE Castelldefels",
+   "campos": [
+    "geometria"
+   ],
+   "detalle": [
+    "perímetro: 185 → 172 vértices"
+   ]
+  },
+  {
    "fecha": "2026-11-23",
    "ambito": "municipio",
    "tipo": "cambio",
