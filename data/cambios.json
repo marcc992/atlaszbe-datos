@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-11",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "03133-zbe-torrevieja",
+   "nombre": "ZBE Torrevieja (zona 1, Centro Urbano – Fachada Litoral)",
+   "campos": [
+    "reglas"
+   ],
+   "detalle": [
+    "reglas: prohibidas A, desde 01/01/2027, L-D 00:00–24:00 → prohibidas A, aviso sin multa, desde 01/01/2027, L-D 00:00–24:00"
+   ]
+  },
+  {
    "fecha": "2026-12-05",
    "ambito": "zona",
    "tipo": "cambio",
