@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-15",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "46220-zbe-sagunto-ciutat-vella",
+   "nombre": "ZBE Sagunto, anillo interior (Ciutat Vella)",
+   "campos": [
+    "estadoSancion"
+   ],
+   "detalle": [
+    "para quien conduce: aviso → sanciona"
+   ]
+  },
+  {
    "fecha": "2026-12-11",
    "ambito": "zona",
    "tipo": "cambio",
