@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-17",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "07040-ayuntamiento-de-palma",
+   "nombre": "Ayuntamiento de Palma",
+   "campos": [
+    "editorial.excepciones"
+   ],
+   "detalle": [
+    "excepciones: condiciones cambiadas"
+   ]
+  },
+  {
    "fecha": "2026-12-15",
    "ambito": "zona",
    "tipo": "cambio",

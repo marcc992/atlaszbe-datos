@@ -1,9 +1,9 @@
 {
   "schema": "v1",
-  "dataVersion": "20261215T051648Z-15044901",
-  "generatedAt": "2026-12-15T05:16:48.644Z",
-  "checkedAt": "2026-12-15T05:16:48.644Z",
-  "contentHash": "150449017814a2fff14402b17906ca466b9899852b2515e666b0013bf4529db4",
+  "dataVersion": "20261217T090209Z-bac65510",
+  "generatedAt": "2026-12-17T09:02:09.111Z",
+  "checkedAt": "2026-12-17T09:02:09.111Z",
+  "contentHash": "bac65510b50f6481a192843ebd6472852da2632561ebee9a5a2cca2ccea027be",
   "pipelineVersion": "0.1.0",
   "baseUrl": "https://datos.atlaszbe.es/v1/",
   "counts": {
@@ -14,65 +14,65 @@
   "sources": [
     {
       "name": "nap-dgt-zbe",
-      "fetchedAt": "2026-12-15T05:17:07.637Z",
+      "fetchedAt": "2026-12-17T09:02:31.385Z",
       "fromCache": false,
       "sha256": "4102dafa62a4dac28e47c8d209f32dcd3e25e3872de0fdb2270096003ab07a21",
       "license": "CC BY 4.0"
     },
     {
       "name": "zaragoza-wfs",
-      "fetchedAt": "2026-12-15T05:16:49.057Z",
+      "fetchedAt": "2026-12-17T09:02:09.479Z",
       "fromCache": false,
-      "sha256": "36a1b5c66ff63e7c414e0bb483904545a8130e7aabb028016493004eb192c774",
+      "sha256": "05b50c839191c8dc0aac4a7e2c729b7387c5894f8855cb7f0eec52c35596d5aa",
       "license": "Ley 37/2007 (reutilización con atribución)"
     },
     {
       "name": "valencia-apr",
-      "fetchedAt": "2026-12-15T05:16:48.987Z",
+      "fetchedAt": "2026-12-17T09:02:09.446Z",
       "fromCache": false,
       "sha256": "e847e029fb3a160dc98f0624f46866b31bee9d71b1acfc18f10eb58feb3b3a59",
       "license": "CC BY 4.0"
     },
     {
       "name": "pamplona-zac",
-      "fetchedAt": "2026-12-15T05:16:49.178Z",
+      "fetchedAt": "2026-12-17T09:02:09.460Z",
       "fromCache": false,
-      "sha256": "752002053bd8e53e3eef0a87c1527886dd59ea783801f052767db51229342c7b",
+      "sha256": "5972a0f1b9ca081a02832cf9feac18b05f745faf5aa9d7a5ca04ad366e9549b3",
       "license": "CC BY 3.0"
     },
     {
       "name": "getafe-zbe",
-      "fetchedAt": "2026-12-15T05:16:49.350Z",
+      "fetchedAt": "2026-12-17T09:02:10.088Z",
       "fromCache": false,
       "sha256": "b955fe34a1c7666ad34c95dd4b3cc439cfd5155f32e9e005b3936ea97262694b",
       "license": "Ley 37/2007 (reutilización con atribución)"
     },
     {
       "name": "icgc-limites",
-      "fetchedAt": "2026-12-15T05:16:49.613Z",
+      "fetchedAt": "2026-12-17T09:02:09.897Z",
       "fromCache": false,
       "sha256": "0148485593545badcd65dbff0126fb27a27e6c8ca5665f8b3e69c22f4ad2c452",
       "license": "Ley 37/2007 (reutilización citando al ICGC)"
     },
     {
       "name": "miteco-zbe",
-      "fetchedAt": "2026-12-15T05:16:49.297Z",
+      "fetchedAt": "2026-12-17T09:02:09.644Z",
       "fromCache": false,
       "sha256": "a0a924c98a4f2f4a78842effa2cb718f428287d56455a8bdea409add5a3cadec",
       "license": "citando la fuente (MITECO)"
     },
     {
       "name": "miteco-perimetros",
-      "fetchedAt": "2026-12-15T05:16:49.434Z",
+      "fetchedAt": "2026-12-17T09:02:09.846Z",
       "fromCache": false,
       "sha256": "443160cc43d65a6f268fc938295f2838062dcd818138157111d4a204339a5c6a",
       "license": "Ley 37/2007 (MITECO)"
     },
     {
       "name": "osm-overpass",
-      "fetchedAt": "2026-12-15T05:17:31.029Z",
-      "fromCache": false,
-      "sha256": "8ce08e3bb2f3d102a929cb8ec097e860af5c551b15366b07174d072dc1355f83",
+      "fetchedAt": "2026-12-17T05:16:40.896Z",
+      "fromCache": true,
+      "sha256": "eb7e58fd03493a459abb593a65d438024dde2ab64847427db9445e49379fa9a8",
       "license": "ODbL 1.0"
     }
   ],
