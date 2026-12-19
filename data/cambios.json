@@ -2,6 +2,32 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-19",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "39075-zbe-santander",
+   "nombre": "ZBE Santander",
+   "campos": [
+    "geometria"
+   ],
+   "detalle": [
+    "perímetro: 159 → 159 vértices"
+   ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "11015-zbe-chiclana-de-la-frontera",
+   "nombre": "ZBE Chiclana de la Frontera",
+   "campos": [
+    "estadoSancion"
+   ],
+   "detalle": [
+    "para quien conduce: aviso → sanciona"
+   ]
+  },
+  {
    "fecha": "2026-12-17",
    "ambito": "zona",
    "tipo": "cambio",
