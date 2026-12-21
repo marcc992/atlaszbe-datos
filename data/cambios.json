@@ -2,6 +2,25 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-21",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "29067-ayuntamiento-de-malaga-zbe",
+   "nombre": "Ayuntamiento de Malaga ZBE",
+   "campos": [
+    "editorial.resumen",
+    "editorial.calendario",
+    "editorial.estadoJudicial",
+    "editorial.faq"
+   ],
+   "detalle": [
+    "resumen: actualizado",
+    "calendario: +2026-12-03 El TSJA comunica al Ayuntamiento que la sentencia es firme. Gestrisam empieza a anular las más de 49.000 denuncias y a devolver las 13.700 ya pagadas, y enviará una notificación a cada persona con derecho a devolución., −2026-11-25 Fecha prevista de firmeza de la sentencia, al acabar el plazo de casación (30 días hábiles desde el 13/10/2026). A partir de entonces se anulan los expedientes y empiezan las devoluciones; si alguien recurriera, habría que esperar al Tribunal Supremo.",
+    "estadoJudicial: actualizado",
+    "faq: actualizado"
+   ]
+  },
+  {
    "fecha": "2026-12-19",
    "ambito": "zona",
    "tipo": "cambio",
