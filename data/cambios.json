@@ -5,6 +5,76 @@
    "fecha": "2026-12-21",
    "ambito": "zona",
    "tipo": "alta",
+   "id": "07061-zbe-soller",
+   "nombre": "ZBE Sóller",
+   "campos": [],
+   "detalle": [
+    "activa; prohibidas ECO, C, B, A, no domiciliados, desde 27/02/2026, L-D 00:00–24:00"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "zona",
+   "tipo": "alta",
+   "id": "21041-zbe-barrio-obrero",
+   "nombre": "ZBE Barrio Obrero (Reina Victoria)",
+   "campos": [],
+   "detalle": [
+    "activa; prohibidas C, B, A, aviso sin multa, desde 30/12/2026, L-D 00:00–24:00"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "zona",
+   "tipo": "alta",
+   "id": "28007-zbe-alcorcon",
+   "nombre": "ZBE Alcorcón",
+   "campos": [],
+   "detalle": [
+    "activa; prohibidas A, no domiciliados, aviso sin multa, desde 17/12/2026, hasta 16/06/2027, L-D 00:00–24:00 · prohibidas A, no domiciliados, desde 17/06/2027, L-D 00:00–24:00"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "municipio",
+   "tipo": "alta",
+   "id": "07061",
+   "nombre": "Sóller",
+   "campos": [],
+   "detalle": [
+    "sin_dato"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "municipio",
+   "tipo": "cambio",
+   "id": "21041",
+   "nombre": "Huelva",
+   "campos": [
+    "zonas"
+   ],
+   "detalle": [
+    "zonas: +21041-zbe-barrio-obrero"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "municipio",
+   "tipo": "cambio",
+   "id": "28007",
+   "nombre": "Alcorcón",
+   "campos": [
+    "zonas"
+   ],
+   "detalle": [
+    "zonas: +28007-zbe-alcorcon"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "zona",
+   "tipo": "alta",
    "id": "08123-zbe-molins-de-rei",
    "nombre": "ZBE Molins de Rei",
    "campos": [],

@@ -18,6 +18,7 @@
 07011,Calvià,Illes Balears,Illes Balears,en_tramite,0,,2026-10-02,no
 07026,Eivissa,Illes Balears,Illes Balears,en_tramite,0,,2026-10-02,no
 07040,Palma,Illes Balears,Illes Balears,vigente,1,07040-ayuntamiento-de-palma,2026-10-02,no
+07061,Sóller,Illes Balears,Illes Balears,sin_dato,1,07061-zbe-soller,,no
 08015,Badalona,Barcelona,Cataluña,vigente,1,08015-zbe-badalona,2026-10-02,no
 08019,Barcelona,Barcelona,Cataluña,vigente,1,08019-zbe-barcelona,2026-10-02,si
 08056,Castelldefels,Barcelona,Cataluña,vigente,1,08056-zbe-castelldefels,2026-10-02,no
@@ -69,7 +70,7 @@
 19130,Guadalajara,Guadalajara,Castilla-La Mancha,vigente,1,19130-zbe-guadalajara,2026-10-02,no
 20045,Irun,Gipuzkoa,País Vasco,en_tramite,0,,2026-10-02,no
 20069,Donostia/San Sebastián,Gipuzkoa,País Vasco,vigente,1,20069-zbe-donostia-san-sebastian,2026-10-02,no
-21041,Huelva,Huelva,Andalucía,en_tramite,0,,2026-10-02,no
+21041,Huelva,Huelva,Andalucía,en_tramite,1,21041-zbe-barrio-obrero,2026-10-02,no
 22125,Huesca,Huesca,Aragón,vigente,1,22125-zbe-huesca,2026-10-02,no
 23050,Jaén,Jaén,Andalucía,en_tramite,0,,2026-10-02,no
 23055,Linares,Jaén,Andalucía,vigente,1,23055-zbe-linares,2026-10-02,no
@@ -80,7 +81,7 @@
 27028,Lugo,Lugo,Galicia,en_tramite,1,27028-zbe-lugo,2026-10-02,no
 28005,Alcalá de Henares,Madrid,Comunidad de Madrid,vigente,1,28005-ayuntamiento-de-alcala-de-henares,2026-10-02,no
 28006,Alcobendas,Madrid,Comunidad de Madrid,vigente,1,28006-zbe-alcobendas,2026-10-02,no
-28007,Alcorcón,Madrid,Comunidad de Madrid,en_tramite,0,,2026-10-02,no
+28007,Alcorcón,Madrid,Comunidad de Madrid,en_tramite,1,28007-zbe-alcorcon,2026-10-02,no
 28013,Aranjuez,Madrid,Comunidad de Madrid,en_tramite,0,,2026-10-02,no
 28014,Arganda del Rey,Madrid,Comunidad de Madrid,pendiente,0,,2026-10-02,no
 28022,Boadilla del Monte,Madrid,Comunidad de Madrid,vigente,1,28022-zbe-boadilla-del-monte,2026-10-02,no
