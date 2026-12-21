@@ -5,6 +5,50 @@
    "fecha": "2026-12-21",
    "ambito": "zona",
    "tipo": "alta",
+   "id": "08123-zbe-molins-de-rei",
+   "nombre": "ZBE Molins de Rei",
+   "campos": [],
+   "detalle": [
+    "activa; prohibidas A, desde 31/12/2026, L-V 07:00–20:00 no festivos · prohibidas B, diésel, solo en episodios de contaminación, desde 01/01/2028, L-V 07:00–20:00 no festivos"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "zona",
+   "tipo": "alta",
+   "id": "08221-zbe-sant-just-desvern",
+   "nombre": "ZBE Sant Just Desvern",
+   "campos": [],
+   "detalle": [
+    "activa; prohibidas A, desde 01/12/2026, L-V 07:00–20:00 no festivos"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "municipio",
+   "tipo": "alta",
+   "id": "08123",
+   "nombre": "Molins de Rei",
+   "campos": [],
+   "detalle": [
+    "sin_dato"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "municipio",
+   "tipo": "alta",
+   "id": "08221",
+   "nombre": "Sant Just Desvern",
+   "campos": [],
+   "detalle": [
+    "sin_dato"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "zona",
+   "tipo": "alta",
    "id": "08263-zbe-sant-vicenc-dels-horts",
    "nombre": "ZBE Sant Vicenç dels Horts",
    "campos": [],
