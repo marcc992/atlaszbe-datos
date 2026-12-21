@@ -4,6 +4,28 @@
   {
    "fecha": "2026-12-21",
    "ambito": "zona",
+   "tipo": "alta",
+   "id": "08263-zbe-sant-vicenc-dels-horts",
+   "nombre": "ZBE Sant Vicenç dels Horts",
+   "campos": [],
+   "detalle": [
+    "activa; prohibidas A, no domiciliados, desde 30/12/2026, L-V 07:00–20:00 no festivos · prohibidas A, domiciliados, desde 01/01/2030, L-V 07:00–20:00 no festivos"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "municipio",
+   "tipo": "alta",
+   "id": "08263",
+   "nombre": "Sant Vicenç dels Horts",
+   "campos": [],
+   "detalle": [
+    "sin_dato"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "ambito": "zona",
    "tipo": "cambio",
    "id": "29067-ayuntamiento-de-malaga-zbe",
    "nombre": "Ayuntamiento de Malaga ZBE",
