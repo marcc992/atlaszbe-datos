@@ -2,6 +2,32 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-22",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "07061-zbe-soller",
+   "nombre": "ZBE Sóller",
+   "campos": [
+    "reglas"
+   ],
+   "detalle": [
+    "reglas: prohibidas ECO, C, B, A, no domiciliados, desde 12/09/2025, L-D 00:00–24:00 → prohibidas ECO, C, B, A, no domiciliados, desde 13/09/2025, L-D 00:00–24:00"
+   ]
+  },
+  {
+   "fecha": "2026-12-22",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "21041-zbe-barrio-obrero",
+   "nombre": "ZBE Barrio Obrero (Reina Victoria)",
+   "campos": [
+    "reglas"
+   ],
+   "detalle": [
+    "reglas: prohibidas C, B, A, aviso sin multa, desde 30/12/2026, L-D 00:00–24:00 → prohibidas C, B, A, aviso sin multa, desde 31/12/2026, L-D 00:00–24:00"
+   ]
+  },
+  {
    "fecha": "2026-12-21",
    "ambito": "zona",
    "tipo": "cambio",
