@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-23",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "39087-zbe-torrelavega",
+   "nombre": "ZBE Torrelavega",
+   "campos": [
+    "editorial.calendario"
+   ],
+   "detalle": [
+    "calendario: +2026-12-24 Por las fiestas de Navidad, los vehículos sin etiqueta pueden entrar desde las 14:00 del 24/12/2026 hasta las 8:00 del 07/01/2027."
+   ]
+  },
+  {
    "fecha": "2026-12-22",
    "ambito": "zona",
    "tipo": "cambio",
