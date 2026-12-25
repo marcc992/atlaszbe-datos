@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-25",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "29901-torremolinos",
+   "nombre": "Torremolinos",
+   "campos": [
+    "reglas"
+   ],
+   "detalle": [
+    "reglas: prohibidas A, desde 15/02/2025, L-D 00:00–24:00 · prohibidas B, A, no domiciliados, desde 15/02/2025, L-D 00:00–24:00 · prohibidas C, B, A, no domiciliados, desde 01/01/2027, L-D 00:00–24:00 → prohibidas A, desde 15/02/2025, L-D 00:00–24:00 · prohibidas B, A, no domiciliados, desde 15/02/2025, L-D 00:00–24:00 · prohibidas C, B, A, no domiciliados, desde 01/01/2027, L-D 00:00–24:00"
+   ]
+  },
+  {
    "fecha": "2026-12-23",
    "ambito": "zona",
    "tipo": "cambio",
