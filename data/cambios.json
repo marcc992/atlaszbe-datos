@@ -5,6 +5,19 @@
    "fecha": "2026-12-29",
    "ambito": "zona",
    "tipo": "cambio",
+   "id": "32054-zbe-ourense",
+   "nombre": "ZBE Ourense Centro",
+   "campos": [
+    "editorial.excepciones"
+   ],
+   "detalle": [
+    "excepciones: condiciones cambiadas"
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "ambito": "zona",
+   "tipo": "cambio",
    "id": "09059-zbe-burgos",
    "nombre": "ZBE Burgos",
    "campos": [
