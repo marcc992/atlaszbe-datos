@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-29",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "09059-zbe-burgos",
+   "nombre": "ZBE Burgos",
+   "campos": [
+    "geometria"
+   ],
+   "detalle": [
+    "perímetro: 374 → 373 vértices"
+   ]
+  },
+  {
    "fecha": "2026-12-25",
    "ambito": "zona",
    "tipo": "cambio",
