@@ -2,6 +2,19 @@
  "dias": 90,
  "cambios": [
   {
+   "fecha": "2026-12-30",
+   "ambito": "zona",
+   "tipo": "cambio",
+   "id": "08263-zbe-sant-vicenc-dels-horts",
+   "nombre": "ZBE Sant Vicenç dels Horts",
+   "campos": [
+    "estadoSancion"
+   ],
+   "detalle": [
+    "para quien conduce: aprobada_sin_aplicar → sanciona"
+   ]
+  },
+  {
    "fecha": "2026-12-29",
    "ambito": "zona",
    "tipo": "cambio",
