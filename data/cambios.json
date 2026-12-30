@@ -5,6 +5,23 @@
    "fecha": "2026-12-30",
    "ambito": "zona",
    "tipo": "cambio",
+   "id": "21041-zbe-barrio-obrero",
+   "nombre": "ZBE Barrio Obrero (Reina Victoria)",
+   "campos": [
+    "estadoSancion",
+    "confianza",
+    "reglas"
+   ],
+   "detalle": [
+    "para quien conduce: aprobada_sin_aplicar → aviso",
+    "confianza: media → alta",
+    "reglas: prohibidas C, B, A, aviso sin multa, desde 31/12/2026, L-D 00:00–24:00 → prohibidas C, B, A, aviso sin multa, desde 29/12/2026, L-D 00:00–24:00"
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "ambito": "zona",
+   "tipo": "cambio",
    "id": "08263-zbe-sant-vicenc-dels-horts",
    "nombre": "ZBE Sant Vicenç dels Horts",
    "campos": [
