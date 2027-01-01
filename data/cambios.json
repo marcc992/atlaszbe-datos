@@ -5,6 +5,53 @@
    "fecha": "2027-01-01",
    "ambito": "zona",
    "tipo": "cambio",
+   "id": "43148-zbe-tarragona",
+   "nombre": "ZBE Tarragona",
+   "campos": [
+    "reglas",
+    "editorial.resumen",
+    "editorial.calendario",
+    "editorial.excepciones",
+    "editorial.extranjeros",
+    "editorial.historicos",
+    "editorial.faq"
+   ],
+   "detalle": [
+    "reglas: A con condiciones, no domiciliados, desde 31/12/2025, hasta 31/12/2026, L-V 07:00–19:00 no festivos · A con condiciones, desde 01/01/2027, L-V 07:00–19:00 no festivos → A con condiciones, no domiciliados, desde 31/12/2025, hasta 31/12/2026, L-V 07:00–19:00 no festivos · A con condiciones, no domiciliados, desde 01/01/2027, hasta 31/12/2027, L-V 07:00–19:00 no festivos · A con condiciones, desde 01/01/2028, L-V 07:00–19:00 no festivos",
+    "resumen: actualizado",
+    "calendario: +2026-06-19 El Pleno aprueba inicialmente una modificación: 24 accesos al año en lugar de 12, todos los domiciliados en Tarragona libres hasta el 31/12/2027 y adaptación automática a las excepciones de la Generalitat. Sale a información pública el 22/09/2026, +2026-11-20 El Pleno aprueba definitivamente la modificación (texto íntegro en el BOPT del 03/12/2026): los domiciliados en Tarragona siguen autorizados hasta el 31/12/2027 y los accesos sin trámite pasan a 24 al año, +2027-01-01 Los accesos sin trámite para vehículos sin etiqueta de fuera de Tarragona pasan de 12 a 24 al año, +2028-01-01 Se acaba la autorización de los domiciliados en Tarragona y la etiqueta B deja de tener acceso libre; la ordenanza tendrá que actualizarse antes para incluirla, como exige el Decret 132/2024, −2026-06-19 El Pleno aprueba inicialmente una modificación: 24 accesos al año en lugar de 12, todos los domiciliados en Tarragona libres hasta el 31/12/2027 y adaptación automática a las excepciones de la Generalitat. Sale a información pública el 22/09/2026; todavía no está en vigor, −2027-01-01 Los domiciliados en Tarragona que viven fuera de la ZBE necesitan una autorización para entrar con un vehículo sin etiqueta (salvo que se apruebe antes la modificación), −2028-01-01 Se acaba la autorización de los residentes dentro de la ZBE y la etiqueta B deja de tener acceso libre; la ordenanza tendrá que actualizarse antes para incluirla, como exige el Decret 132/2024",
+    "excepciones: condiciones cambiadas",
+    "extranjeros: actualizado",
+    "historicos: actualizado",
+    "faq: actualizado"
+   ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "ambito": "zona",
+   "tipo": "alta",
+   "id": "08211-zbe-sant-feliu-de-llobregat",
+   "nombre": "ZBE Sant Feliu de Llobregat",
+   "campos": [],
+   "detalle": [
+    "programada; prohibidas A, no domiciliados, desde 21/01/2027, L-V 07:00–20:00 no festivos · prohibidas B, no domiciliados, turismos, motos, ciclomotores, desde 01/01/2028, L-V 07:00–20:00 no festivos"
+   ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "ambito": "municipio",
+   "tipo": "alta",
+   "id": "08211",
+   "nombre": "Sant Feliu de Llobregat",
+   "campos": [],
+   "detalle": [
+    "sin_dato"
+   ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "ambito": "zona",
+   "tipo": "cambio",
    "id": "03133-zbe-torrevieja",
    "nombre": "ZBE Torrevieja (zona 1, Centro Urbano – Fachada Litoral)",
    "campos": [
